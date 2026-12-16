@@ -2,7 +2,7 @@
 
 [Spinning Up Research](https://zbib.net/Spinning-up-research/) is a guide to getting started in large language model and reinforcement learning research. It follows the structure of [Spinning Up in Deep Learning](https://zbib.net/spinningup-dl/).
 
-The two parts are outlines. Start writing in [Large Language Model Research](docs/intro/llm.md) or [Reinforcement Learning Research](docs/intro/rl.md). The experiment and model pages are placeholders.
+The [14-chapter outline](https://zbib.net/Spinning-up-research/#chapters) runs from the history of deep learning to open problems in RL and language models. Each chapter has its own Markdown file in [docs/intro/](docs/intro/). The experiment and model pages are placeholders.
 
 ## Preview the site
 
@@ -17,7 +17,7 @@ Open [localhost:8000](http://localhost:8000) for a live preview. Run `make check
 
 ## Add a section
 
-1. Open the [LLM](docs/intro/llm.md) or [RL](docs/intro/rl.md) outline and replace the relevant *Coming soon.* line with your notes. Follow the [section template](templates/section.md).
+1. Find your chapter in the `Chapters` block of [docs/index.md](docs/index.md). For a new chapter, replace the placeholder below the table of contents with the first section. Follow the [section template](templates/section.md).
 2. Use the [style guide](docs/etc/style-guide.md) for math, figures, citations and code. The [part template](templates/part.md) shows how to finish a chapter.
 3. For a new page, add its path to [the landing page](docs/index.md). Its table of contents also controls the sidebar.
 4. Run `make check` and review the page in the browser.

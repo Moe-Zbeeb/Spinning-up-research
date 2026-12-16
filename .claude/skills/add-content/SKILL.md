@@ -13,9 +13,9 @@ The landing page and sidebar share the `{toctree}` blocks in `docs/index.md`. Th
 
 - Create a page with a lowercase filename such as `section_name.md`. Put its path without the extension in the appropriate tree. Keep `:maxdepth: 2`.
 - Use the page's single `#` title for its sidebar label. The order of entries and `##` headings determines the navigation order.
-- When moving or renaming a page, fix the tree entry and incoming links. Inside a page, use relative links with the extension, such as `[LLM research](../intro/llm.md)`. Check anchors after changing headings.
+- When moving or renaming a page, fix the tree entry and incoming links. Inside a page, use relative links with the extension, such as `[LLM Architecture Standards](../intro/llm.md)`. Check anchors after changing headings.
 - For an unwritten page outside `intro/`, copy `templates/placeholder.md`. Replace the entire admonition when writing the page. For a model reference, use `templates/model.md`.
-- For `intro/llm.md` and `intro/rl.md`, follow `templates/part.md`. Keep the table of contents immediately under the title on both parts and any page with two or more topics.
+- For chapters in `docs/intro/`, follow `templates/part.md`. Keep the table of contents immediately under the title on every chapter and any page with two or more topics. Unwritten chapters use `:local:` to hide the empty table. Remove that option when adding the first section.
 
 ````markdown
 ```{contents} Table of Contents

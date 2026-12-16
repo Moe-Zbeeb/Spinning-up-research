@@ -6,7 +6,7 @@
 
 ## How to Use This Template
 
-A topic is one `##` section of a part page. The section below, on gradient clipping, is a complete example of the shape every topic follows. Copy its structure, not its words.
+A topic is one `##` section of a chapter. The section below, on gradient clipping, is a complete example of the shape every topic follows. Copy its structure, not its words.
 
 1. An opening paragraph that says what the topic is and why the reader needs it now.
 2. The idea, one step at a time. Each new term is bold where it is defined. Each equation is introduced by the sentence before it, and the sentence after it explains any symbol the reader has not met yet.

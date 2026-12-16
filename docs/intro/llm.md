@@ -1,21 +1,10 @@
-# Part 1: Large Language Model Research
+# Chapter 3: LLM Architecture Standards
 
 ```{contents} Table of Contents
 :depth: 2
+:local:
 ```
 
-```{admonition} Coming soon
-We’re writing this part one section at a time.
-```
+*This chapter is coming soon.*
 
-## Language Modeling
-
-*Coming soon.*
-
-## Pretraining and Post-Training
-
-*Coming soon.*
-
-## Evaluating Language Models
-
-*Coming soon.*
+[View all chapters](../index.md#chapters)

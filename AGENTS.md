@@ -1,14 +1,14 @@
 # Spinning Up Research
 
-This Sphinx site follows the structure and house style of [Spinning Up in Deep Learning](https://github.com/Moe-Zbeeb/spinningup-dl). The two research parts are `docs/intro/llm.md` for large language models and `docs/intro/rl.md` for reinforcement learning.
+This Sphinx site follows the structure and house style of [Spinning Up in Deep Learning](https://github.com/Moe-Zbeeb/spinningup-dl). Each research chapter has a file in `docs/intro/`. The `Chapters` block in `docs/index.md` sets their order.
 
 ## Turning Notes Into a Section
 
 1. Match the notes to a page and heading. If the intended placement is unclear, ask before changing the outline.
-2. Read `templates/section.md` and `docs/etc/style-guide.md`. Replace only the relevant `*Coming soon.*` with the section. Keep other topics intact.
+2. Read `templates/section.md` and `docs/etc/style-guide.md`. For an unwritten chapter, replace the placeholder below the contents directive with the first section. For an existing outline, replace only the relevant `*Coming soon.*` line. Keep other topics intact.
 3. Preserve the definitions, equations, examples and claims in the notes. Turn fragments into full sentences and remove repetition. Flag conflicting statements or likely errors and explain any correction.
 4. Introduce the topic and define unfamiliar symbols. Keep any additions beyond the notes explicit in your reply. Do not invent examples, research results, references or prerequisites.
-5. Follow `templates/part.md` for the whole part. With the first written topic, add a short opening drawn from the headings. Keep the top “Coming soon” box while any topics are unfinished. When the last one is complete, remove the box and end with `## Recap`.
+5. Follow `templates/part.md` for the whole chapter. With the first written topic, add a short opening drawn from the headings. Keep the top “Coming soon” box while any listed topics are unfinished. When the last one is complete, remove the box and end with `## Recap`.
 
 ## House Style
 

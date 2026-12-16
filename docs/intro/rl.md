@@ -1,21 +1,10 @@
-# Part 2: Reinforcement Learning Research
+# Chapter 7: Classic RL
 
 ```{contents} Table of Contents
 :depth: 2
+:local:
 ```
 
-```{admonition} Coming soon
-We’re writing this part one section at a time.
-```
+*This chapter is coming soon.*
 
-## Agents and Environments
-
-*Coming soon.*
-
-## Policies and Value Functions
-
-*Coming soon.*
-
-## Evaluating Policies
-
-*Coming soon.*
+[View all chapters](../index.md#chapters)

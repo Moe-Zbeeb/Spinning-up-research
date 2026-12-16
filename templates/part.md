@@ -1,14 +1,14 @@
-# Part N: Title of the Part
+# Chapter N: Title of the Chapter
 
 ```{contents} Table of Contents
 :depth: 2
 ```
 
 ```{admonition} Coming soon
-This part is being written. Its sections are listed below and will be filled in one at a time.
+We’re writing this chapter one section at a time.
 ```
 
-Open with one short paragraph that welcomes the reader and says what this part is about. It sits under the table of contents, and under the "Coming soon" box for as long as the part has unwritten sections. Then list what the part covers, taken from its section headings, as Spinning Up does. In this part, we aim to acquaint you with
+Open with one short paragraph that welcomes the reader and says what this chapter is about. It sits under the table of contents, and under the "Coming soon" box for as long as the chapter has unwritten sections. Then list what the chapter covers, taken from its section headings, as Spinning Up does. In this chapter, we aim to acquaint you with
 
 - the first idea, in a few words,
 - the second idea,
@@ -26,4 +26,4 @@ Every topic is one `##` section, written in the shape shown in `templates/sectio
 
 ## Recap
 
-A finished part ends with a recap: two or three sentences on what the reader can now do, and a link to where they should go next. The recap is added, and the "Coming soon" box removed, when the last section is written.
+End a finished chapter with two or three sentences on what the reader can now do and a link to the next chapter. The recap is added, and the "Coming soon" box removed, when the last section is written.
