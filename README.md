@@ -19,7 +19,7 @@ Open [localhost:8000](http://localhost:8000) for a live preview. Run `make check
 
 1. Find your chapter in the `Chapters` block of [docs/index.md](docs/index.md). For a new chapter, replace the placeholder below the table of contents with the first section. Follow the [section template](templates/section.md).
 2. Use the [style guide](docs/etc/style-guide.md) for math, figures, citations and code. The [part template](templates/part.md) shows how to finish a chapter.
-3. For a new page, add its path to [the landing page](docs/index.md). Its table of contents also controls the sidebar.
+3. For a new page, add its path to [the landing page](docs/index.md). Its table of contents sets the order of the previous and next links.
 4. Run `make check` and review the page in the browser.
 
 ## Site layout

@@ -8,13 +8,13 @@ orphan: true
 :depth: 2
 ```
 
-This page shows every element a content page can use, written the way it should appear in a real page. Open its source next to the rendered page and copy what you need. It is not linked from the sidebar.
+This page shows every element a content page can use, written the way it should appear in a real page. Open its source next to the rendered page and copy what you need. It is not linked from the homepage.
 
 Like every content page on Spinning Up, it opens with a table of contents.
 
 ## Text
 
-Body text is set in Inter at 16px with a 28px line height. Use **bold** for a term at the point where it is defined, *italics* for emphasis, and `inline code` for anything a reader would type: a function such as `torch.nn.Linear`, a shape such as `(batch, features)`, or a file name.
+Body text is set in Computer Modern Unicode Serif. Use **bold** for a term at the point where it is defined, *italics* for emphasis, and `inline code` for anything a reader would type, such as `torch.nn.Linear`, a shape like `(batch, features)`, or a file name.
 
 Use relative paths for links to other pages, such as [Chapter 1](../intro/history.md). External links use the full URL, as in the [PyTorch documentation](https://pytorch.org/docs/).
 

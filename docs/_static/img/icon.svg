@@ -1,21 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Spinning Up Research">
-  <defs>
-    <linearGradient id="ink" x1="0" y1="0" x2="0.7" y2="1">
-      <stop stop-color="#3459ff"/>
-      <stop offset="1" stop-color="#7945e8"/>
-    </linearGradient>
-    <path id="blade" d="M45 34C60 9 89 19 99 41C85 28 66 24 54 34C51 33 48 33 45 34Z"/>
-  </defs>
-  <g fill="url(#ink)">
-    <use href="#blade" transform="rotate(0 50 50)"/>
-    <use href="#blade" transform="rotate(36 50 50)"/>
-    <use href="#blade" transform="rotate(72 50 50)"/>
-    <use href="#blade" transform="rotate(108 50 50)"/>
-    <use href="#blade" transform="rotate(144 50 50)"/>
-    <use href="#blade" transform="rotate(180 50 50)"/>
-    <use href="#blade" transform="rotate(216 50 50)"/>
-    <use href="#blade" transform="rotate(252 50 50)"/>
-    <use href="#blade" transform="rotate(288 50 50)"/>
-    <use href="#blade" transform="rotate(324 50 50)"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges" fill="#23231f">
+  <path d="M2 0h12v1h1v12h-4v1h3v2H2v-2h3v-1H1V1h1z"/>
+  <path fill="#fbfaf4" d="M2 1h12v11H2zM6 13h4v1H6z"/>
+  <path d="M3 2h10v8H3z"/>
+  <path fill="#fbfaf4" d="M5 4h1v1h1v1h1v1H7v1H6v1H5V7h1V6H5zM8 8h3v1H8z"/>
 </svg>

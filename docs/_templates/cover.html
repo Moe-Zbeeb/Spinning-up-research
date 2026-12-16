@@ -1,52 +1,33 @@
-{% set symbols = {
-  'intro/history':'history', 'intro/transformers':'network', 'intro/llm':'blocks',
-  'intro/profiling':'gauge', 'intro/architecture_methods':'workflow', 'intro/inference':'cpu',
-  'intro/rl':'gamepad-2', 'intro/rl_environments':'orbit', 'intro/rlvr':'badge-check',
-  'intro/verifiers':'scan-search', 'intro/benchmarking':'chart-no-axes-column',
-  'intro/agents':'bot', 'intro/context_and_memory':'brain-circuit', 'intro/open_problems':'telescope'
-} %}
-<div class="guide-cover" id="welcome-to-spinning-up-research">
-  <header class="hero" id="spinning-up-research">
-    <div class="hero-copy">
-      <h1>Spinning Up <em>Research</em></h1>
-      <p>{{ guide_description|e }}</p>
-      <div class="hero-actions">
-        <a class="start" href="{{ pathto('user/introduction') }}">Get started {{ icon('arrow-right') }}</a>
-        <a class="browse" href="#chapters">View chapters {{ icon('arrow-down') }}</a>
-      </div>
-    </div>
-    <img class="hero-art" alt="" src="{{ pathto('_static/img/orbit.svg', 1) }}" width="540" height="440">
+<div id="welcome-to-spinning-up-research">
+  <header class="title-page" id="spinning-up-research">
+    <img src="{{ logo_url }}" width="100" height="80" alt="">
+    <h1>{{ project|e }}</h1>
+    <a href="https://zbib.net/blog/" rel="author">{{ author|e }}</a>
+    <p>{{ guide_description|e }}</p>
   </header>
-  {% for group in guide_groups if group.name == 'Chapters' %}
-  <section id="chapters" aria-labelledby="chapter-title">
-    <div class="chapter-heading">
-      <h2 id="chapter-title">Chapters <span>{{ group.pages|length }}</span></h2>
-      <div class="view-options" role="group" aria-label="Chapter layout">
-        <button class="icon-button" data-view="list" aria-label="List view" title="List view" aria-pressed="true">{{ icon('list') }}</button>
-        <button class="icon-button" data-view="grid" aria-label="Grid view" title="Grid view" aria-pressed="false">{{ icon('layout-grid') }}</button>
-      </div>
-    </div>
-    <ol class="chapter-list">
-    {% for page in group.pages %}
-      <li>
-        <a href="{{ pathto(page.path) }}">
-          <span class="number">{{ '%02d'|format(loop.index) }}</span>
-          <span class="topic-icon">{{ icon(symbols.get(page.path, 'book-open')) }}</span>
-          <span>{{ page.title|e }}</span>
-          {{ icon('arrow-up-right') }}
-        </a>
-      </li>
-    {% endfor %}
-    </ol>
-    {% if guide_note %}<p class="chapter-note">{{ guide_note|e }}</p>{% endif %}
-  </section>
-  {% endfor %}
-  <div class="directory">
-    {% for group in guide_groups if group.name != 'Chapters' %}
-    <section>
+  <div class="contents-list">
+    {% for group in guide_groups if group.name == 'Chapters' %}
+    <section id="chapters">
       <h2>{{ group.name|e }}</h2>
-      {% for page in group.pages %}<a href="{{ pathto(page.path) }}">{{ page.title|e }}</a>{% endfor %}
+      <ol>
+        {% for page in group.pages %}
+        <li><a href="{{ pathto(page.path) }}">{{ page.title|e }}</a></li>
+        {% endfor %}
+      </ol>
+      {% if guide_note %}<p>{{ guide_note|e }}</p>{% endif %}
     </section>
     {% endfor %}
+    <div class="directory">
+      {% for group in guide_groups if group.name != 'Chapters' %}
+      <section{% if group.name == 'Resources' %} id="resources"{% endif %}>
+        <h2>{{ group.name|e }}</h2>
+        <ul>
+          {% for page in group.pages %}
+          <li><a href="{{ pathto(page.path) }}">{{ page.title|e }}</a></li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endfor %}
+    </div>
   </div>
 </div>

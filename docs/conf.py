@@ -20,7 +20,7 @@ source_suffix = {
     ".rst": "restructuredtext",
 }
 root_doc = "index"
-templates_path = ["_templates", "_static/icons"]
+templates_path = ["_templates"]
 exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 
 myst_enable_extensions = [
@@ -45,22 +45,18 @@ mathjax4_config = {
     }
 }
 
-html_theme = "sphinx_rtd_theme"
-html_theme_options = {
-    "sticky_navigation": False,
-}
+html_theme = "basic"
 html_logo = "_static/img/logo.svg"
 html_title = project
 html_static_path = ["_static"]
 html_css_files = ["css/modify.css"]
-html_js_files = ["js/guide.js"]
 html_favicon = "_static/img/icon.svg"
 html_baseurl = f"https://zbib.net/{github_repo}/"
 html_show_sourcelink = False
 html_copy_source = False
 html_scaled_image_link = False
 html_context = {
-    "display_github": True,
+    "author": author,
     "github_user": github_user,
     "github_repo": github_repo,
     "github_version": "main",
@@ -73,6 +69,9 @@ copybutton_prompt_is_regexp = True
 
 
 def guide_navigation(app, pagename, templatename, context, doctree):
+    if pagename != root_doc:
+        return
+
     groups = []
     for tree in app.env.master_doctree.findall(addnodes.toctree):
         pages = []
@@ -81,12 +80,11 @@ def guide_navigation(app, pagename, templatename, context, doctree):
             if path.startswith("intro/"):
                 title = title.partition(": ")[2] or title
             pages.append({"path": path, "title": title})
-        groups.append({"name": tree["caption"], "pages": pages, "active": pagename in tree["includefiles"]})
+        groups.append({"name": tree["caption"], "pages": pages})
     context["guide_groups"] = groups
-    if pagename == root_doc:
-        paragraphs = (node.astext() for node in doctree.findall(nodes.paragraph) if isinstance(node.parent, nodes.section))
-        context["guide_description"] = next(paragraphs, "")
-        context["guide_note"] = next(paragraphs, "")
+    paragraphs = (node.astext() for node in doctree.findall(nodes.paragraph) if isinstance(node.parent, nodes.section))
+    context["guide_description"] = next(paragraphs, "")
+    context["guide_note"] = next(paragraphs, "")
 
 
 def setup(app):

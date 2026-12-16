@@ -1,12 +1,15 @@
 <footer>
   {% if pagename != root_doc and (prev or next) %}
   <nav class="pager" aria-label="Guide pages">
-    {% if prev %}<a href="{{ prev.link|e }}" rel="prev" title="{{ prev.title|striptags|e }}">{{ icon('arrow-left') }} Previous</a>{% endif %}
-    {% if next %}<a href="{{ next.link|e }}" rel="next" title="{{ next.title|striptags|e }}">Next {{ icon('arrow-right') }}</a>{% endif %}
+    {% if prev %}<a href="{{ prev.link|e }}" rel="prev" title="{{ prev.title|striptags|e }}">← Previous</a>{% endif %}
+    {% if next %}<a href="{{ next.link|e }}" rel="next" title="{{ next.title|striptags|e }}">Next →</a>{% endif %}
   </nav>
   {% endif %}
   <div class="credits">
     <span>© {{ copyright|e }}</span>
-    <a href="https://zbib.net/spinningup-dl/">Spinning Up in Deep Learning {{ icon('arrow-up-right') }}</a>
+    <a href="https://zbib.net/spinningup-dl/">Spinning Up in Deep Learning</a>
+    {% if hasdoc(pagename) and page_source_suffix %}
+    <a href="{{ repository }}/edit/{{ github_version }}{{ conf_py_path }}{{ pagename }}{{ page_source_suffix }}">Edit on GitHub</a>
+    {% endif %}
   </div>
 </footer>
