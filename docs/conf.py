@@ -2,7 +2,7 @@ from docutils import nodes
 from sphinx import addnodes
 
 project = "Spinning Up Research"
-author = "Mohammad Zbeeb"
+author = "Mohamad Zbib"
 copyright = f"2026, {author}"
 
 github_user = "Moe-Zbeeb"
