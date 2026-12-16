@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 408" role="img" aria-labelledby="title">
+  <title id="title">Spinning Up Research</title>
+  <g transform="translate(54 89) scale(2.4)">
+    <g fill="none" stroke="#840132" stroke-width="6" stroke-linecap="round">
+      <path d="M14 48H82M14 48C48 48 33 14 66 14H82M14 48C48 48 33 82 66 82H82"/>
+      <circle cx="14" cy="48" r="10" fill="#eeedee"/>
+      <circle cx="82" cy="14" r="10" fill="#840132"/>
+      <circle cx="82" cy="48" r="10" fill="#eeedee"/>
+      <circle cx="82" cy="82" r="10" fill="#eeedee"/>
+    </g>
+  </g>
+  <g font-family="Lato, Helvetica Neue, Arial, sans-serif" font-size="113" fill="#840132" letter-spacing="-2">
+    <text x="338" y="183" font-weight="700">Spinning Up</text>
+    <text x="338" y="309">Research</text>
+  </g>
+</svg>
