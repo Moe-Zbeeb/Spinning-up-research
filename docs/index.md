@@ -1,11 +1,8 @@
-# Welcome to Spinning Up Research!
+# Spinning Up Research
 
-```{image} _static/img/banner.svg
-:alt: A language model generates several continuations of a prompt. Each receives a reward.
-:width: 100%
-```
+A guide to getting started in large language model (LLM) and reinforcement learning (RL) research.
 
-Spinning Up Research is a guide to getting started in large language model (LLM) and reinforcement learning (RL) research. We’re writing the [14 chapters](#chapters) one section at a time.
+We’re writing the [14 chapters](#chapters) one section at a time.
 
 ```{toctree}
 :maxdepth: 2

@@ -14,7 +14,7 @@ Like every content page on Spinning Up, it opens with a table of contents.
 
 ## Text
 
-Body text is set in Lato at 16px with a 24px line height, the same as OpenAI's Spinning Up. Use **bold** for a term at the point where it is defined, *italics* for emphasis, and `inline code` for anything a reader would type: a function such as `torch.nn.Linear`, a shape such as `(batch, features)`, or a file name.
+Body text is set in Inter at 16px with a 28px line height. Use **bold** for a term at the point where it is defined, *italics* for emphasis, and `inline code` for anything a reader would type: a function such as `torch.nn.Linear`, a shape such as `(batch, features)`, or a file name.
 
 Use relative paths for links to other pages, such as [Chapter 1](../intro/history.md). External links use the full URL, as in the [PyTorch documentation](https://pytorch.org/docs/).
 

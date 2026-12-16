@@ -12,7 +12,7 @@ Read `AGENTS.md` for the notes workflow. Use `docs/etc/style-guide.md` for rende
 The landing page and sidebar share the `{toctree}` blocks in `docs/index.md`. The six content folders are `user/`, `background/`, `intro/`, `resources/`, `models/` and `etc/` under `docs/`.
 
 - Create a page with a lowercase filename such as `section_name.md`. Put its path without the extension in the appropriate tree. Keep `:maxdepth: 2`.
-- Use the page's single `#` title for its sidebar label. The order of entries and `##` headings determines the navigation order.
+- Use the page's single `#` title for its sidebar label. The order of entries determines the navigation order. The active page shows its section headings. Choose a chapter icon in `docs/_templates/cover.html` or use the default book icon.
 - When moving or renaming a page, fix the tree entry and incoming links. Inside a page, use relative links with the extension, such as `[LLM Architecture Standards](../intro/llm.md)`. Check anchors after changing headings.
 - For an unwritten page outside `intro/`, copy `templates/placeholder.md`. Replace the entire admonition when writing the page. For a model reference, use `templates/model.md`.
 - For chapters in `docs/intro/`, follow `templates/part.md`. Keep the table of contents immediately under the title on every chapter and any page with two or more topics. Unwritten chapters use `:local:` to hide the empty table. Remove that option when adding the first section.
@@ -29,7 +29,7 @@ The landing page and sidebar share the `{toctree}` blocks in `docs/index.md`. Th
 - To reference an equation in `llm.md`, end the display with `$$ (eq-llm-name)` and cite it with `` {eq}`eq-llm-name` ``. Use the filename stem with underscores replaced by hyphens for the page prefix.
 - Use a fenced `{admonition} You Should Know` for a callout. Put a `{sidebar} (Optional) Title` directly beneath the relevant heading. Check its width above and below 1420 pixels.
 - Label every code fence with its language. Use `text` for pseudocode.
-- Put figures in `docs/_static/img/<page-name>/` and reference them with a relative `{figure}` directive. Include `:alt:` and a caption describing the takeaway. The logo, icon and banner are static SVGs in `docs/_static/img/`.
+- Put figures in `docs/_static/img/<page-name>/` and reference them with a relative `{figure}` directive. Include `:alt:` and a caption describing the takeaway. The logo, favicon and cover artwork are static SVGs in `docs/_static/img/`.
 - Keep styling in `docs/_static/css/modify.css`. Avoid raw HTML, Markdown image syntax, inline styling and custom classes.
 - Cite a paper with `[^key]` at the claim and a `[^key]:` definition at the end of the file. Use a linked bulleted list for a reading list.
 

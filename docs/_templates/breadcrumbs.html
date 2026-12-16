@@ -1,9 +1,11 @@
-{% extends "!breadcrumbs.html" %}
-
-{% block breadcrumbs %}
-<li><a href="{{ pathto(master_doc) }}">Docs</a> &raquo;</li>
-{%- for doc in parents %}
-<li><a href="{{ doc.link|e }}">{{ doc.title }}</a> &raquo;</li>
-{%- endfor %}
-<li>{{ title }}</li>
-{% endblock %}
+<header class="guide-bar">
+  <nav class="trail" aria-label="Page navigation">
+    <a href="{{ pathto(root_doc) }}">{{ icon('book-open') }}Guide</a>
+    {{ icon('chevron-right') }}
+    <span aria-current="page">{% if pagename == root_doc %}Overview{% else %}{{ title }}{% endif %}</span>
+  </nav>
+  {% if hasdoc(pagename) and page_source_suffix and display_vcs_links|default(true) %}
+  <a class="edit" href="https://github.com/{{ github_user }}/{{ github_repo }}/blob/{{ github_version }}{{ conf_py_path }}{{ pagename }}{{ page_source_suffix }}"><span class="fa fa-github" aria-hidden="true"></span>Edit on GitHub {{ icon('arrow-up-right') }}</a>
+  {% endif %}
+  <button class="icon-button theme-switch" aria-label="Switch color theme">{{ icon('moon') }}{{ icon('sun') }}</button>
+</header>

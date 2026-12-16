@@ -1,3 +1,6 @@
+from docutils import nodes
+from sphinx import addnodes
+
 project = "Spinning Up Research"
 author = "Mohammad Zbeeb"
 copyright = f"2026, {author}"
@@ -17,7 +20,7 @@ source_suffix = {
     ".rst": "restructuredtext",
 }
 root_doc = "index"
-templates_path = ["_templates"]
+templates_path = ["_templates", "_static/icons"]
 exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 
 myst_enable_extensions = [
@@ -44,12 +47,13 @@ mathjax4_config = {
 
 html_theme = "sphinx_rtd_theme"
 html_theme_options = {
-    "logo_only": True,
+    "sticky_navigation": False,
 }
 html_logo = "_static/img/logo.svg"
 html_title = project
 html_static_path = ["_static"]
 html_css_files = ["css/modify.css"]
+html_js_files = ["js/guide.js"]
 html_favicon = "_static/img/icon.svg"
 html_baseurl = f"https://zbib.net/{github_repo}/"
 html_show_sourcelink = False
@@ -66,3 +70,24 @@ html_context = {
 pygments_style = "default"
 copybutton_prompt_text = r">>> |\.\.\. |\$ "
 copybutton_prompt_is_regexp = True
+
+
+def guide_navigation(app, pagename, templatename, context, doctree):
+    groups = []
+    for tree in app.env.master_doctree.findall(addnodes.toctree):
+        pages = []
+        for label, path in tree["entries"]:
+            title = label or app.env.titles[path].astext()
+            if path.startswith("intro/"):
+                title = title.partition(": ")[2] or title
+            pages.append({"path": path, "title": title})
+        groups.append({"name": tree["caption"], "pages": pages, "active": pagename in tree["includefiles"]})
+    context["guide_groups"] = groups
+    if pagename == root_doc:
+        paragraphs = (node.astext() for node in doctree.findall(nodes.paragraph) if isinstance(node.parent, nodes.section))
+        context["guide_description"] = next(paragraphs, "")
+        context["guide_note"] = next(paragraphs, "")
+
+
+def setup(app):
+    app.connect("html-page-context", guide_navigation)

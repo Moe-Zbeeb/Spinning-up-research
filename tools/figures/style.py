@@ -3,14 +3,14 @@ import matplotlib
 matplotlib.use("svg")
 import matplotlib.pyplot as plt
 
-BLUE = "#2e95d3"
-INK = "#404452"
-GRID = "#e4e4e8"
-MAROON = "#840132"
+BLUE = "#444ce7"
+INK = "#192038"
+GRID = "#e5e8f3"
+VIOLET = "#8049d7"
 ORANGE = "#e86c09"
 GREEN = "#10a37f"
-GRAY = "#8e8ea0"
-SERIES = [BLUE, MAROON, ORANGE, GREEN]
+GRAY = "#656c84"
+SERIES = [BLUE, VIOLET, ORANGE, GREEN]
 
 
 def setup():
@@ -18,7 +18,7 @@ def setup():
         "svg.fonttype": "path",
         "svg.hashsalt": "spinning-up-research",
         "font.family": "sans-serif",
-        "font.sans-serif": ["Lato", "Helvetica Neue", "Helvetica", "Arial", "DejaVu Sans"],
+        "font.sans-serif": ["Inter", "Lato", "Helvetica Neue", "Helvetica", "Arial", "DejaVu Sans"],
         "mathtext.fontset": "cm",
         "axes.edgecolor": INK,
         "axes.labelcolor": INK,

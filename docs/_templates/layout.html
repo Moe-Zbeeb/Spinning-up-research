@@ -1,0 +1,76 @@
+{% extends "!layout.html" %}
+
+{% macro icon(name) -%}
+<span class="glyph" aria-hidden="true">{% include name ~ ".svg" %}</span>
+{%- endmacro %}
+
+{% macro brand() -%}
+<a class="brand" href="{{ pathto(root_doc) }}">
+  <img src="{{ logo_url }}" alt="" width="42" height="42">
+  <span>Spinning Up <strong>Research</strong></span>
+</a>
+{%- endmacro %}
+
+{% block htmltitle %}
+{% if pagename == root_doc %}<title>{{ project|e }}</title>{% else %}{{ super() }}{% endif %}
+{% endblock %}
+
+{% block extrahead %}
+<link rel="preload" href="{{ pathto('_static/fonts/inter-latin.woff2', 1) }}" as="font" type="font/woff2" crossorigin>
+{% endblock %}
+
+{% block extrabody %}
+<a class="skip" href="#guide-content">Skip to content</a>
+{% endblock %}
+
+{% block sidebartitle %}
+<div class="brand-row">
+  {{ brand() }}
+  <button class="icon-button close-rail" aria-label="Close navigation">{{ icon('x') }}</button>
+</div>
+<form class="guide-search" role="search" action="{{ pathto('search') }}" method="get">
+  {{ icon('search') }}
+  <input type="search" name="q" placeholder="Search the guide" aria-label="Search the guide" aria-keyshortcuts="/">
+  <kbd>/</kbd>
+</form>
+{% endblock %}
+
+{% block navigation %}
+{% set symbols = {'User Documentation':'file-text', 'Background':'layers', 'Chapters':'book-open', 'Resources':'library', 'Models Docs':'box', 'Etc.':'info'} %}
+<div class="guide-nav" id="guide-nav">
+  <a class="overview" href="{{ pathto(root_doc) }}"{% if pagename == root_doc %} aria-current="page"{% endif %}>{{ icon('house') }}Overview</a>
+  {% for group in guide_groups %}
+  {% set chapters = group.name == 'Chapters' %}
+  <details{% if chapters %} class="chapter-group"{% endif %}{% if group.active or chapters %} open{% endif %}>
+    <summary>{{ icon(symbols.get(group.name, 'file-text')) }}{{ group.name|e }}{{ icon('chevron-down') }}</summary>
+    <ul>
+    {% for page in group.pages %}
+      <li>
+        <a href="{{ pathto(page.path) }}"{% if page.path == pagename %} aria-current="page"{% endif %}>
+          {% if chapters %}<span class="number">{{ '%02d'|format(loop.index) }}</span>{% endif %}
+          <span>{{ page.title|e }}</span>
+        </a>
+        {% if page.path == pagename and display_toc %}<div class="page-sections">{{ toc }}</div>{% endif %}
+      </li>
+    {% endfor %}
+    </ul>
+  </details>
+  {% endfor %}
+</div>
+{% endblock %}
+
+{% block mobile_nav %}
+<button class="icon-button open-rail" aria-controls="guide-nav" aria-expanded="false" aria-label="Open navigation">{{ icon('menu') }}</button>
+{{ brand() }}
+<button class="icon-button theme-switch" aria-label="Switch color theme">{{ icon('moon') }}{{ icon('sun') }}</button>
+{% endblock %}
+
+{% block document %}
+<div id="guide-content" tabindex="-1">
+  {% if pagename == root_doc %}
+    {% include "cover.html" %}
+  {% else %}
+    <div class="reading">{{ super() }}</div>
+  {% endif %}
+</div>
+{% endblock %}

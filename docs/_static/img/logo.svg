@@ -1,16 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 408" role="img" aria-labelledby="title">
-  <title id="title">Spinning Up Research</title>
-  <g transform="translate(54 89) scale(2.4)">
-    <g fill="none" stroke="#840132" stroke-width="6" stroke-linecap="round">
-      <path d="M14 48H82M14 48C48 48 33 14 66 14H82M14 48C48 48 33 82 66 82H82"/>
-      <circle cx="14" cy="48" r="10" fill="#eeedee"/>
-      <circle cx="82" cy="14" r="10" fill="#840132"/>
-      <circle cx="82" cy="48" r="10" fill="#eeedee"/>
-      <circle cx="82" cy="82" r="10" fill="#eeedee"/>
-    </g>
-  </g>
-  <g font-family="Lato, Helvetica Neue, Arial, sans-serif" font-size="113" fill="#840132" letter-spacing="-2">
-    <text x="338" y="183" font-weight="700">Spinning Up</text>
-    <text x="338" y="309">Research</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Spinning Up Research">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="0.7" y2="1">
+      <stop stop-color="#3459ff"/>
+      <stop offset="1" stop-color="#7945e8"/>
+    </linearGradient>
+    <path id="blade" d="M45 34C60 9 89 19 99 41C85 28 66 24 54 34C51 33 48 33 45 34Z"/>
+  </defs>
+  <g fill="url(#ink)">
+    <use href="#blade" transform="rotate(0 50 50)"/>
+    <use href="#blade" transform="rotate(36 50 50)"/>
+    <use href="#blade" transform="rotate(72 50 50)"/>
+    <use href="#blade" transform="rotate(108 50 50)"/>
+    <use href="#blade" transform="rotate(144 50 50)"/>
+    <use href="#blade" transform="rotate(180 50 50)"/>
+    <use href="#blade" transform="rotate(216 50 50)"/>
+    <use href="#blade" transform="rotate(252 50 50)"/>
+    <use href="#blade" transform="rotate(288 50 50)"/>
+    <use href="#blade" transform="rotate(324 50 50)"/>
   </g>
 </svg>
